@@ -2,7 +2,7 @@
 
 Optimizing inventory flow and warehouse capacity is vital to cutting holding costs and preventing stockouts. In this end-to-end Power BI project, I transformed raw supply chain data into an executive decision-making dashboard — uncovering insights across warehouse utilization, inventory turnover, backorder fulfillment, and regional cost performance to mirror real-world logistics operations.
 
-![Dashboard Preview](images/dashboard_overview.png)
+![Dashboard Preview](your_exact_image_name.png)
 
 ## 📊 Dashboard Overview
 
